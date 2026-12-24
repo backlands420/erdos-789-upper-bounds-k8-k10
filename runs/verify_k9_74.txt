@@ -1,0 +1,1 @@
+K=9 |S|=74 admissible K-subsets: 0 (search nodes 14239540)

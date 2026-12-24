@@ -1,0 +1,1 @@
+K=10 |S|=88 admissible K-subsets: 0 (search nodes 50125148)
