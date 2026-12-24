@@ -1,0 +1,5 @@
+mode=brute K=8 |S|=59 admissible K-subsets: 0
+
+real	2m9.381s
+user	2m44.110s
+sys	0m0.008s

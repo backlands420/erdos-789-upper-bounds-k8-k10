@@ -1,0 +1,5 @@
+mode=dfs K=8 |S|=59 admissible K-subsets: 0 (nodes 2459378)
+
+real	0m0.583s
+user	0m0.599s
+sys	0m0.000s
